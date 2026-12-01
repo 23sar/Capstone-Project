@@ -1,0 +1,5 @@
+numpy>=2.0.0
+pandas>=2.2.0
+bokeh>=3.4.0
+pathway>=0.16.0; sys_platform != "win32"
+pytest>=8.0.0
